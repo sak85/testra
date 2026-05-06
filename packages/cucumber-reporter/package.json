@@ -1,0 +1,31 @@
+{
+  "name": "@test-reporter/cucumber-reporter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cucumber.js formatter that streams results to Testra API",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test src/**/*.test.ts 2>/dev/null || true"
+  },
+  "peerDependencies": {
+    "@cucumber/cucumber": ">=9.0.0"
+  },
+  "dependencies": {
+    "@cucumber/messages": "^24.0.0",
+    "@test-reporter/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.1",
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  }
+}

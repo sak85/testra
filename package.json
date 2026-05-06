@@ -1,0 +1,19 @@
+{
+  "name": "testra-platform",
+  "private": true,
+  "packageManager": "pnpm@9.14.2",
+  "scripts": {
+    "install:all": "pnpm install",
+    "build": "pnpm -r run build",
+    "dev": "pnpm run --parallel --filter \"./apps/*\" dev",
+    "dev:api": "pnpm --filter @test-reporter/api dev",
+    "dev:web": "pnpm --filter @test-reporter/web dev",
+    "test": "pnpm -r run test",
+    "start:api": "pnpm --filter @test-reporter/api start:prod",
+    "start:web": "pnpm --filter @test-reporter/web preview",
+    "lint": "pnpm -r run lint --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

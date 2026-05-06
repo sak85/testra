@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="testra-mark" x1="6" y1="4" x2="34" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c46a4f" />
+      <stop offset="1" stop-color="#6b2f22" />
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#testra-mark)" />
+  <path
+    stroke="#fff5f0"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    d="M10 11h20M20 11v19"
+  />
+</svg>

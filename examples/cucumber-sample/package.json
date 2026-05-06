@@ -1,0 +1,17 @@
+{
+  "name": "cucumber-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "cucumber-js --config cucumber.mjs",
+    "test:reported": "cucumber-js --config cucumber.mjs"
+  },
+  "testReporter": {
+    "apiBaseUrl": "http://127.0.0.1:3000",
+    "projectKey": "cucumber-sample"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.1",
+    "@test-reporter/cucumber-reporter": "workspace:*"
+  }
+}
